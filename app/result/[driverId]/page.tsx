@@ -100,7 +100,7 @@ export default async function ResultPage({ params, searchParams }: Props) {
                   }}
                 >
                   <div className="flex items-center gap-1.5">
-                    <TeamLogo teamId={r2Driver.teamId} size={14} color={r2Driver.teamColor} />
+                    <TeamLogo teamId={r2Driver.teamId} size={14} />
                     <span className="text-gray-500 text-xs truncate">{r2Driver.team}</span>
                   </div>
                   <span
@@ -123,7 +123,7 @@ export default async function ResultPage({ params, searchParams }: Props) {
                   }}
                 >
                   <div className="flex items-center gap-1.5">
-                    <TeamLogo teamId={r3Driver.teamId} size={14} color={r3Driver.teamColor} />
+                    <TeamLogo teamId={r3Driver.teamId} size={14} />
                     <span className="text-gray-500 text-xs truncate">{r3Driver.team}</span>
                   </div>
                   <span
