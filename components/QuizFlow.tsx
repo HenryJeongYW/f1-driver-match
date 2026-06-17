@@ -7,7 +7,7 @@ import { QUESTIONS } from "@/data/questions";
 import type { DimensionWeights } from "@/data/questions";
 import { calculateMatches, encodeResults } from "@/lib/scoring";
 
-const ZERO_VECTOR: DimensionWeights = [0, 0, 0, 0, 0, 0];
+const ZERO_VECTOR: DimensionWeights = [0, 0, 0, 0, 0, 0, 0, 0];
 
 function addWeights(a: DimensionWeights, b: DimensionWeights): DimensionWeights {
   return a.map((v, i) => v + b[i]) as DimensionWeights;

@@ -1,7 +1,7 @@
 import type { DriverProfile } from "@/data/drivers";
 
 interface RadarChartProps {
-  values: DriverProfile; // [aggression, emotion, strategy, social, underdog, rebel]
+  values: DriverProfile; // [aggression, consistency, technical, emotion, narrative, teamPlayer, legacy, rebel]
   color: string;
   size?: number;
 }
@@ -9,8 +9,8 @@ interface RadarChartProps {
 const CX = 160;
 const CY = 160;
 const MAX_R = 95;
-const N = 6;
-const LABELS = ["공격성", "감정표현", "전략형", "팬친화", "언더독", "반항기"];
+const N = 8;
+const LABELS = ["공격성", "안정성", "기술형", "감정표현", "서사형", "팀플레이", "레거시", "반항기"];
 const GRID_LEVELS = [2, 4, 6, 8, 10];
 
 function axisAngle(i: number): number {
@@ -29,16 +29,17 @@ function polygonPoints(radii: number[]): string {
 }
 
 function labelAnchor(i: number): "middle" | "start" | "end" {
-  if (i === 0 || i === 3) return "middle";
-  if (i === 1 || i === 2) return "start";
+  if (i === 0 || i === 4) return "middle";
+  if (i === 1 || i === 2 || i === 3) return "start";
   return "end";
 }
 
 function labelDY(i: number): string {
-  if (i === 0) return "-8";
-  if (i === 3) return "16";
-  if (i === 1 || i === 5) return "-4";
-  return "14";
+  if (i === 0) return "-10";
+  if (i === 1 || i === 7) return "-4";
+  if (i === 2 || i === 6) return "4";
+  if (i === 3 || i === 5) return "12";
+  return "18";
 }
 
 export default function RadarChart({ values, color, size = 320 }: RadarChartProps) {

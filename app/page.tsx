@@ -35,7 +35,7 @@ export default function IntroPage() {
             누구?
           </h1>
           <p className="text-gray-400 text-base md:text-lg leading-relaxed">
-            10가지 F1 상황으로 알아보는<br />
+            15가지 F1 상황으로 알아보는<br />
             나와 딱 맞는 2026 그리드 드라이버
           </p>
         </div>
@@ -48,7 +48,7 @@ export default function IntroPage() {
           </div>
           <div className="w-px bg-gray-800" />
           <div>
-            <div className="font-orbitron text-2xl text-white font-bold">10</div>
+            <div className="font-orbitron text-2xl text-white font-bold">15</div>
             <div className="text-gray-500 text-xs mt-1">질문</div>
           </div>
           <div className="w-px bg-gray-800" />

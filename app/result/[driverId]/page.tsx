@@ -71,6 +71,25 @@ export default async function ResultPage({ params, searchParams }: Props) {
           {driver.description}
         </p>
 
+        {/* 드라이버 서사 */}
+        <div className="border-l-2 pl-4" style={{ borderColor: driver.teamColor }}>
+          <p className="font-orbitron text-xs tracking-widest text-gray-600 uppercase mb-2">
+            Driver Story
+          </p>
+          <p className="text-white font-bold text-base leading-snug mb-3">
+            {driver.narrative.headline}
+          </p>
+          <p className="text-gray-300 text-sm leading-relaxed mb-3">
+            {driver.narrative.story}
+          </p>
+          <p
+            className="text-gray-500 text-xs italic leading-relaxed border-t pt-3"
+            style={{ borderColor: `${driver.teamColor}33` }}
+          >
+            &ldquo;{driver.narrative.keyMoment}&rdquo;
+          </p>
+        </div>
+
         {/* 레이더 차트 */}
         <div>
           <p className="font-orbitron text-xs tracking-widest text-gray-600 uppercase mb-4">
