@@ -2,7 +2,6 @@ export type DimensionWeights = [number, number, number, number, number, number, 
 // [aggression, consistency, technical, emotion, narrative, teamPlayer, legacy, rebel]
 
 export interface QuestionOption {
-  emoji: string;
   text: string;
   weights: DimensionWeights;
 }
@@ -22,22 +21,18 @@ export const QUESTIONS: Question[] = [
     question: "어떻게 할래?",
     options: [
       {
-        emoji: "🚀",
         text: "지금 당장 밀어붙인다. 기회는 한 번이야.",
         weights: [3, -1, 0, 1, 0, -1, 0, 2],
       },
       {
-        emoji: "⏳",
         text: "타이어를 아끼며 다음 기회를 노린다.",
         weights: [0, 3, 1, 0, 0, 0, 1, -1],
       },
       {
-        emoji: "📡",
         text: "팀에게 시도할까 묻는다.",
         weights: [0, 1, 1, 0, 0, 3, 0, -1],
       },
       {
-        emoji: "🎯",
         text: "심리전으로 상대를 압박해 실수를 유도한다.",
         weights: [2, 1, 2, 0, 0, 0, 0, 1],
       },
@@ -49,22 +44,18 @@ export const QUESTIONS: Question[] = [
     question: "어떻게 반응할래?",
     options: [
       {
-        emoji: "🎧",
         text: "무전으로 즉시 팀에게 사과한다.",
         weights: [0, 2, 0, 3, 0, 3, 0, -1],
       },
       {
-        emoji: "💪",
         text: "말없이 페이스를 올려 묵묵히 만회한다.",
         weights: [3, 2, 0, -1, 1, 1, 0, 1],
       },
       {
-        emoji: "🔧",
         text: "차 세팅이나 외부 요인을 설명한다.",
         weights: [0, 1, 3, 1, 0, 1, 0, 2],
       },
       {
-        emoji: "💥",
         text: "분노가 폭발해서 무전이 달아오른다.",
         weights: [2, -1, 0, 3, 1, -1, 0, 3],
       },
@@ -76,22 +67,18 @@ export const QUESTIONS: Question[] = [
     question: "어떤 전략으로 달릴래?",
     options: [
       {
-        emoji: "🔥",
         text: "한계 너머까지 밀어붙여 가장 좋은 출발 자리를 노린다.",
         weights: [3, -1, 0, 2, 1, 0, 2, 2],
       },
       {
-        emoji: "🛡️",
         text: "안정적인 랩으로 3위권을 확보한다.",
         weights: [-1, 3, 1, 0, 0, 1, 1, -1],
       },
       {
-        emoji: "📊",
         text: "엔지니어 데이터를 바탕으로 최적 라인을 찾는다.",
         weights: [0, 2, 3, 0, 0, 2, 1, -1],
       },
       {
-        emoji: "⚡",
         text: "직감을 믿고 느끼는 대로 달린다.",
         weights: [2, -1, 0, 3, 1, 0, 0, 3],
       },
@@ -103,22 +90,18 @@ export const QUESTIONS: Question[] = [
     question: "넌?",
     options: [
       {
-        emoji: "✅",
         text: "군말 없이 따른다. 팀이 먼저야.",
         weights: [-1, 2, 0, 0, 0, 3, 1, -3],
       },
       {
-        emoji: "❌",
         text: "무시하고 계속 레이싱한다.",
         weights: [3, 0, 0, 2, 1, -3, 1, 3],
       },
       {
-        emoji: "🤝",
         text: "상황을 분석해 팀과 협상한다.",
         weights: [0, 1, 3, 1, 0, 2, 2, 0],
       },
       {
-        emoji: "😤",
         text: "따르긴 하지만 무전으로 강하게 항의한다.",
         weights: [1, 0, 0, 3, 0, 0, 0, 3],
       },
@@ -130,22 +113,18 @@ export const QUESTIONS: Question[] = [
     question: "어떻게 자신을 표현할래?",
     options: [
       {
-        emoji: "📊",
         text: "기록과 수치로 퍼포먼스를 설명한다.",
         weights: [0, 3, 3, -1, 0, 1, 2, 0],
       },
       {
-        emoji: "🥹",
         text: "팬들에게 감사하며 감동적인 소감을 전한다.",
         weights: [0, 1, 0, 3, 2, 2, 1, 0],
       },
       {
-        emoji: "🎤",
         text: "간결하게 핵심만 말하고 물러난다.",
         weights: [1, 3, 1, -1, 0, 1, 2, 0],
       },
       {
-        emoji: "🗣️",
         text: "솔직하고 거침없이 자기 의견을 말한다.",
         weights: [1, 0, 0, 3, 1, 0, 0, 3],
       },
@@ -159,22 +138,18 @@ export const QUESTIONS: Question[] = [
     question: "어떤 챔피언십 스토리가 가장 감동적인가요?",
     options: [
       {
-        emoji: "🌟",
         text: "어린 나이에 폭발적인 천재성으로 기록을 갈아치운 이야기",
         weights: [3, 1, 2, 1, 0, 0, 3, 1],
       },
       {
-        emoji: "🔥",
         text: "오랜 무명 끝에 마침내 찾아온 기회를 잡아낸 이야기",
         weights: [0, 2, 0, 2, 3, 1, 1, 0],
       },
       {
-        emoji: "⚔️",
         text: "팀의 배신 속에서 혼자 싸워 끝내 증명해낸 이야기",
         weights: [2, 1, 0, 2, 3, -2, 2, 3],
       },
       {
-        emoji: "🏥",
         text: "큰 사고와 부상을 딛고 다시 포디엄으로 돌아온 이야기",
         weights: [1, 2, 0, 3, 3, 1, 2, 0],
       },
@@ -186,22 +161,18 @@ export const QUESTIONS: Question[] = [
     question: "은퇴 후 어떤 레거시를 남기고 싶어?",
     options: [
       {
-        emoji: "🏆",
         text: "깨지지 않는 기록으로 역사에 이름을 남기고 싶다.",
         weights: [2, 2, 1, 0, 0, 0, 3, 1],
       },
       {
-        emoji: "❤️",
         text: "팬들의 마음속에 영원히 살아있는 드라이버가 되고 싶다.",
         weights: [0, 1, 0, 3, 2, 1, 2, 0],
       },
       {
-        emoji: "🎓",
         text: "후배 드라이버들에게 길을 열어준 멘토로 기억되고 싶다.",
         weights: [0, 2, 1, 2, 1, 3, 3, 0],
       },
       {
-        emoji: "🔬",
         text: "F1의 방식 자체를 바꾼 혁신가로 남고 싶다.",
         weights: [2, 1, 3, 0, 1, 0, 3, 3],
       },
@@ -213,22 +184,18 @@ export const QUESTIONS: Question[] = [
     question: "가장 공감되는 F1 인생 이야기는?",
     options: [
       {
-        emoji: "🌱",
         text: "늦깎이 루키로 데뷔해 모두의 예상을 뒤엎은 이야기",
         weights: [1, 1, 0, 2, 3, 1, 0, 2],
       },
       {
-        emoji: "⚡",
         text: "어린 나이에 빠르게 빛났지만, 기복도 있었던 천재의 이야기",
         weights: [3, -1, 1, 2, 2, 0, 2, 2],
       },
       {
-        emoji: "🤝",
         text: "한 팀에 오랜 시간 헌신해 끝내 결실을 맺은 이야기",
         weights: [0, 3, 1, 2, 1, 3, 3, -1],
       },
       {
-        emoji: "🚀",
         text: "모든 체제에 맞서 독자적인 길을 개척한 이야기",
         weights: [2, 1, 1, 2, 3, -2, 2, 3],
       },
@@ -240,22 +207,18 @@ export const QUESTIONS: Question[] = [
     question: "당신이 생각하는 F1에서 가장 아름다운 순간은?",
     options: [
       {
-        emoji: "🔄",
         text: "마지막 랩에서 믿기 힘든 역전 드라마가 펼쳐질 때",
         weights: [3, 0, 0, 3, 3, 0, 1, 1],
       },
       {
-        emoji: "⚙️",
         text: "드라이버가 기계처럼 실수 없는 완벽한 레이스를 보여줄 때",
         weights: [0, 3, 3, 0, 0, 1, 3, 0],
       },
       {
-        emoji: "🎯",
         text: "드라이버와 팀이 완벽하게 맞물려 최고의 전략을 구사할 때",
         weights: [0, 2, 3, 1, 0, 3, 2, 0],
       },
       {
-        emoji: "💪",
         text: "모든 역경 속에서도 시상대에 오를 때",
         weights: [2, 1, 0, 2, 3, 1, 2, 0],
       },
@@ -267,22 +230,18 @@ export const QUESTIONS: Question[] = [
     question: "드라이버로서 어떤 마음가짐으로 시즌에 임할래?",
     options: [
       {
-        emoji: "💀",
         text: "매 레이스마다 한계를 시험한다. 두려움은 없어.",
         weights: [3, -1, 0, 1, 1, 0, 2, 3],
       },
       {
-        emoji: "🎯",
         text: "포인트를 계산하며 장기전으로 챔피언십을 노린다.",
         weights: [0, 3, 2, 0, 0, 1, 3, -1],
       },
       {
-        emoji: "🎉",
         text: "팬들이 즐길 수 있는 레이스를 만든다.",
         weights: [1, 0, 0, 3, 2, 2, 1, 0],
       },
       {
-        emoji: "⚡",
         text: "시스템에 맞서며 내 방식을 증명한다.",
         weights: [2, 0, 1, 1, 2, -2, 2, 3],
       },
@@ -296,22 +255,18 @@ export const QUESTIONS: Question[] = [
     question: "어떤 팀 구조에서 일하고 싶어?",
     options: [
       {
-        emoji: "👑",
         text: "나를 1번 드라이버로 확실히 지원해주는 팀",
         weights: [2, 1, 0, 0, 1, 0, 2, 0],
       },
       {
-        emoji: "⚖️",
         text: "팀메이트와 완전히 동등한 조건에서 경쟁하는 팀",
         weights: [2, 1, 1, 0, 0, 1, 0, 2],
       },
       {
-        emoji: "🤝",
         text: "팀 전체의 성공을 위해 역할을 분담하는 팀",
         weights: [-1, 2, 1, 1, 0, 3, 2, -2],
       },
       {
-        emoji: "🆓",
         text: "자유롭게 내 레이싱을 펼칠 수 있는 팀",
         weights: [2, 0, 0, 1, 1, -2, 0, 3],
       },
@@ -323,22 +278,18 @@ export const QUESTIONS: Question[] = [
     question: "어떤 방식으로 소통하고 싶어?",
     options: [
       {
-        emoji: "💬",
         text: "느낌과 감각을 감정적으로 공유한다.",
         weights: [1, 0, 0, 3, 1, 2, 0, 1],
       },
       {
-        emoji: "💻",
         text: "냉철하게 데이터와 수치만 교환한다.",
         weights: [0, 2, 3, -1, 0, 2, 2, -1],
       },
       {
-        emoji: "🧠",
         text: "대부분 혼자 판단하고 필요할 때만 묻는다.",
         weights: [1, 1, 2, 0, 0, -2, 0, 2],
       },
       {
-        emoji: "🔄",
         text: "끊임없이 전략을 조율하며 함께 최적화한다.",
         weights: [0, 2, 2, 1, 0, 3, 2, 0],
       },
@@ -350,22 +301,18 @@ export const QUESTIONS: Question[] = [
     question: "어떤 팀 컬처가 가장 매력적이야?",
     options: [
       {
-        emoji: "🏛️",
         text: "전통의 강호. 수십 년의 역사와 DNA가 있는 팀.",
         weights: [0, 2, 2, 1, 1, 2, 3, -1],
       },
       {
-        emoji: "🔥",
         text: "언더독의 도전. 아무도 믿지 않는 팀에서 기적을 만드는 것.",
         weights: [1, 1, 0, 2, 3, 1, 0, 2],
       },
       {
-        emoji: "🤖",
         text: "최첨단 기술집약. 가장 빠른 머신을 만드는 공학적 혁신팀.",
         weights: [0, 2, 3, 0, 0, 1, 2, 0],
       },
       {
-        emoji: "🌀",
         text: "혼돈 속의 자유. 체계는 없지만 개성이 넘치는 팀.",
         weights: [1, -1, 0, 2, 2, -1, 0, 3],
       },
@@ -377,22 +324,18 @@ export const QUESTIONS: Question[] = [
     question: "이상적인 팀메이트와의 관계는?",
     options: [
       {
-        emoji: "🤜🤛",
         text: "서킷 밖에서는 절친, 안에서는 라이벌.",
         weights: [2, 1, 0, 3, 1, 1, 0, 1],
       },
       {
-        emoji: "⚔️",
         text: "완전한 라이벌. 같은 팀이어도 절대 봐주지 않는다.",
         weights: [3, 1, 0, 1, 1, -2, 1, 3],
       },
       {
-        emoji: "🤝",
         text: "데이터를 공유하고 함께 성장하는 파트너.",
         weights: [-1, 2, 3, 1, 0, 3, 2, -2],
       },
       {
-        emoji: "🤐",
         text: "서로 존중하되 적당한 거리를 유지한다.",
         weights: [0, 2, 1, 0, 0, 1, 2, 0],
       },
@@ -404,22 +347,18 @@ export const QUESTIONS: Question[] = [
     question: "지금 들어가면 현재 순위를 잃을 것 같아. 어떻게 해?",
     options: [
       {
-        emoji: "📥",
         text: "즉시 들어간다. 팀 전략을 신뢰해.",
         weights: [-1, 2, 0, 0, 0, 3, 1, -3],
       },
       {
-        emoji: "🏎️",
         text: "무시하고 달린다. 이 순간을 빼앗길 수 없어.",
         weights: [3, 0, 0, 1, 2, -3, 2, 3],
       },
       {
-        emoji: "💬",
         text: "팀과 협상하며 조금 더 달린다.",
         weights: [1, 1, 2, 0, 1, 1, 2, 1],
       },
       {
-        emoji: "😡",
         text: "들어가긴 하지만 무선으로 강하게 항의한다.",
         weights: [1, 0, 0, 3, 1, 0, 0, 3],
       },

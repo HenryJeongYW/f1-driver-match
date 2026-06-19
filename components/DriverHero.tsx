@@ -4,6 +4,14 @@ import { useState } from "react";
 import TeamLogo from "./TeamLogo";
 import type { TeamId } from "@/data/drivers";
 
+const FLAG_TO_CODE: Record<string, string> = {
+  "🇳🇱": "NLD", "🇫🇷": "FRA", "🇬🇧": "GBR", "🇦🇺": "AUS",
+  "🇲🇨": "MCO", "🇮🇹": "ITA", "🇪🇸": "ESP", "🇨🇦": "CAN",
+  "🇦🇷": "ARG", "🇹🇭": "THA", "🇳🇿": "NZL", "🇸🇪": "SWE",
+  "🇩🇪": "GER", "🇧🇷": "BRA", "🇲🇽": "MEX", "🇫🇮": "FIN",
+  "🇯🇵": "JPN",
+};
+
 interface DriverHeroProps {
   photoUrl: string;
   driverName: string;
@@ -79,8 +87,10 @@ export default function DriverHero({
         <span className="text-white text-sm font-medium opacity-80 tracking-wide">{team}</span>
       </div>
 
-      {/* 국기 (오른쪽 상단) */}
-      <div className="absolute top-3 right-3 text-2xl">{flag}</div>
+      {/* 국가 코드 (오른쪽 상단) */}
+      <div className="absolute top-3 right-3 font-mono text-xs tracking-widest text-white/50">
+        {FLAG_TO_CODE[flag] ?? flag}
+      </div>
     </div>
   );
 }
