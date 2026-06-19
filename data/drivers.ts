@@ -82,7 +82,7 @@ export const DRIVERS: Driver[] = [
         "2025년 레이싱 불스 데뷔 시즌에 꾸준한 포인트를 쌓으며 레드불 시스템의 신뢰를 얻었다. 프랑스-알제리 이중 국적으로 두 나라의 열렬한 응원을 받는 신예. 말보다 랩타임으로 자신을 표현하는 스타일이 레드불 메인팀에 부른 이유다.",
       keyMoment: "\"저는 그냥 달릴 뿐이에요. 결과는 나중에 봐요.\" — 데뷔 시즌 인터뷰",
     },
-    profile: [6, 7, 7, 3, 6, 5, 2, 4],
+    profile: [5, 9, 8, 3, 5, 6, 2, 3],
   },
   {
     id: "norris",
@@ -105,7 +105,7 @@ export const DRIVERS: Driver[] = [
       keyMoment:
         "여러 빅팀의 러브콜을 거절하며: \"나는 우승을 기다려도 맥라렌에서 할 거야.\"",
     },
-    profile: [6, 6, 6, 9, 7, 7, 5, 5],
+    profile: [6, 6, 6, 8, 6, 7, 5, 5],
   },
   {
     id: "piastri",
@@ -127,7 +127,7 @@ export const DRIVERS: Driver[] = [
         "F3, F2 연속 챔피언임에도 정규 F1 시트를 얻지 못하는 기막힌 상황에서 극적인 계약 반전으로 맥라렌에 합류했다. 데뷔 첫 해부터 팀메이트 노리스와 당당히 맞서며 2024 카타르 GP 등 다수의 우승을 차지했다. 우승해도 침착, 실수해도 침착 — 냉철함 그 자체.",
       keyMoment: "2024 카타르 GP 우승 후 담담하게: \"좋은 레이스였습니다. 그게 다예요.\"",
     },
-    profile: [6, 8, 8, 2, 5, 6, 3, 2],
+    profile: [5, 8, 8, 1, 4, 7, 3, 4],
   },
   {
     id: "leclerc",
@@ -150,7 +150,7 @@ export const DRIVERS: Driver[] = [
       keyMoment:
         "2024 모나코 GP 우승 후 눈물을 훔치며: \"이 우승은 당신을 위한 것이에요, 줄스.\"",
     },
-    profile: [7, 6, 5, 9, 7, 5, 6, 6],
+    profile: [7, 6, 5, 9, 8, 5, 6, 5],
   },
   {
     id: "hamilton",
@@ -196,7 +196,7 @@ export const DRIVERS: Driver[] = [
       keyMoment:
         "2020 사히르 GP, 해밀턴 대신 출전해 압도적인 선두를 달리다 피트스톱 실수로 탈락 — 그 냉정함은 변하지 않았다",
     },
-    profile: [5, 9, 9, 4, 4, 7, 5, 3],
+    profile: [4, 9, 8, 4, 5, 7, 5, 4],
   },
   {
     id: "antonelli",
@@ -219,7 +219,7 @@ export const DRIVERS: Driver[] = [
       keyMoment:
         "\"저는 그냥 제 레이스를 하면 돼요. 나머지는 신경 쓰지 않아요.\" — 데뷔 전 인터뷰",
     },
-    profile: [7, 5, 5, 6, 8, 5, 2, 6],
+    profile: [7, 5, 6, 7, 9, 5, 2, 5],
   },
   {
     id: "alonso",
@@ -264,7 +264,7 @@ export const DRIVERS: Driver[] = [
         "아버지가 팀 오너인 드라이버라는 꼬리표는 평생 따라다닌다. 하지만 2021 터키 GP 폴포지션은 순수한 실력으로 빼낸 것이었다. 세계 최고의 드라이버 알론소와 매주 비교당하는 가장 어려운 포지션에서도 자기 페이스를 잃지 않고 버텨내고 있다.",
       keyMoment: "2021 터키 GP 폴포지션 — 모두가 의심했던 그가 가장 빠른 랩을 찍었다",
     },
-    profile: [4, 5, 4, 5, 4, 6, 3, 3],
+    profile: [4, 6, 4, 6, 4, 7, 3, 3],
   },
   {
     id: "gasly",
@@ -287,7 +287,7 @@ export const DRIVERS: Driver[] = [
       keyMoment:
         "2020 이탈리아 GP 우승 후 눈물을 글썽이며: \"앙투안, 이건 너를 위한 거야.\"",
     },
-    profile: [6, 6, 5, 8, 9, 6, 5, 5],
+    profile: [6, 6, 5, 9, 9, 6, 5, 3],
   },
   {
     id: "colapinto",
@@ -356,7 +356,7 @@ export const DRIVERS: Driver[] = [
       keyMoment:
         "2023년 심각한 수술 후 그리드로 복귀하며: \"살아있다는 게 먼저고, 레이싱은 그다음이에요.\"",
     },
-    profile: [4, 7, 5, 8, 7, 9, 3, 3],
+    profile: [4, 7, 4, 9, 7, 8, 3, 3],
   },
   {
     id: "ocon",
@@ -379,7 +379,7 @@ export const DRIVERS: Driver[] = [
       keyMoment:
         "2021 헝가리 GP 우승 후 눈물을 글썽이며: \"이 우승은 가족 모두를 위한 거예요.\"",
     },
-    profile: [7, 6, 5, 7, 9, 5, 4, 7],
+    profile: [7, 5, 5, 6, 9, 5, 4, 8],
   },
   {
     id: "bearman",
@@ -402,7 +402,7 @@ export const DRIVERS: Driver[] = [
       keyMoment:
         "페라리 첫 레이스 전날 밤: \"긴장된다고요? 아니요, 그냥 달리면 돼요.\"",
     },
-    profile: [9, 5, 5, 6, 8, 5, 2, 6],
+    profile: [8, 6, 5, 6, 8, 5, 2, 7],
   },
   {
     id: "lawson",
@@ -425,7 +425,7 @@ export const DRIVERS: Driver[] = [
       keyMoment:
         "2023 시즌 중반 긴급 투입 첫 레이스에서 전 팀메이트를 오버테이크하며: \"그냥 제 드라이브를 했어요.\"",
     },
-    profile: [8, 5, 5, 6, 7, 4, 2, 8],
+    profile: [9, 4, 5, 4, 6, 3, 2, 9],
   },
   {
     id: "lindblad",
@@ -447,7 +447,7 @@ export const DRIVERS: Driver[] = [
         "2026 시즌 F1 최연소 드라이버로 데뷔해 모든 기대를 짊어지고 그리드에 올랐다. 레드불 주니어 프로그램에서 빠르게 성장했으며, 아직 틀이 잡히지 않은 가능성 그 자체다. 이야기는 이제 막 시작됐다.",
       keyMoment: "데뷔 기자회견에서: \"두렵지 않아요. 그냥 제 레이스를 할 거예요.\"",
     },
-    profile: [7, 5, 6, 5, 8, 5, 1, 5],
+    profile: [6, 4, 6, 5, 6, 5, 1, 7],
   },
   {
     id: "hulkenberg",
@@ -470,7 +470,7 @@ export const DRIVERS: Driver[] = [
       keyMoment:
         "F1 복귀 후: \"저는 끝났다고 생각한 사람들에게 보여주고 싶었어요. 아직 여기 있어요.\"",
     },
-    profile: [5, 7, 7, 4, 8, 6, 6, 4],
+    profile: [5, 8, 8, 3, 9, 6, 7, 4],
   },
   {
     id: "bortoleto",
@@ -493,7 +493,7 @@ export const DRIVERS: Driver[] = [
       keyMoment:
         "2024 F2 챔피언십 확정 후: \"알론소에게 배운 것들이 있어요. 그것을 F1에서 보여줄 거예요.\"",
     },
-    profile: [7, 5, 6, 6, 7, 5, 2, 5],
+    profile: [7, 6, 7, 5, 8, 5, 2, 4],
   },
   {
     id: "perez",
@@ -538,7 +538,7 @@ export const DRIVERS: Driver[] = [
       keyMoment:
         "인스타그램 업로드: \"To Whom It May Concern\" — 이후 수백만 팔로워가 그를 알게 됐다",
     },
-    profile: [4, 7, 6, 5, 7, 7, 5, 7],
+    profile: [3, 7, 6, 3, 8, 7, 5, 8],
   },
   {
     id: "tsunoda",
@@ -585,7 +585,7 @@ export const DRIVERS: Driver[] = [
       keyMoment:
         "2022 F2 챔피언십 확정 후: \"기회는 반드시 와요. 준비되어 있을 거예요.\"",
     },
-    profile: [5, 7, 7, 4, 7, 6, 2, 3],
+    profile: [3, 9, 7, 2, 9, 7, 2, 1],
     isReserve: true,
   },
   {
@@ -609,7 +609,7 @@ export const DRIVERS: Driver[] = [
       keyMoment:
         "\"나는 미하엘의 아들 이전에 나 자신이에요. 내 이름을 만들고 싶어요.\"",
     },
-    profile: [5, 6, 5, 5, 9, 6, 4, 4],
+    profile: [4, 6, 5, 5, 10, 5, 5, 3],
     isReserve: true,
   },
 ];

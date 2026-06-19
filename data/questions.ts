@@ -18,7 +18,7 @@ export const QUESTIONS: Question[] = [
   // ─── Category A: 레이싱 스타일 & 성격 ───────────────────────────
   {
     id: 1,
-    context: "DRS 존에서 오버테이크 기회가 찾아왔어. 리스크가 꽤 높은 상황이야.",
+    context: "경쟁자를 바로 앞에 두고 치고 나갈 기회가 생겼어. 리스크가 꽤 높은 상황이야.",
     question: "어떻게 할래?",
     options: [
       {
@@ -45,12 +45,12 @@ export const QUESTIONS: Question[] = [
   },
   {
     id: 2,
-    context: "레이스 도중 큰 실수를 저질렀어. 팀 포인트에도 영향이 갈 수 있는 상황.",
+    context: "경기 도중 큰 실수를 저질렀어. 팀 결과에도 영향이 갈 수 있어.",
     question: "어떻게 반응할래?",
     options: [
       {
         emoji: "🎧",
-        text: "팀 무선에서 바로 인정하고 사과한다.",
+        text: "무전으로 즉시 팀에게 사과한다.",
         weights: [0, 2, 0, 3, 0, 3, 0, -1],
       },
       {
@@ -65,19 +65,19 @@ export const QUESTIONS: Question[] = [
       },
       {
         emoji: "💥",
-        text: "분노가 폭발해서 팀 라디오가 달아오른다.",
+        text: "분노가 폭발해서 무전이 달아오른다.",
         weights: [2, -1, 0, 3, 1, -1, 0, 3],
       },
     ],
   },
   {
     id: 3,
-    context: "퀄리파잉 마지막 아웃랩. 갑자기 트랙 컨디션이 불규칙해졌어.",
+    context: "예선 마지막 주행, 갑자기 트랙 상태가 나빠졌어.",
     question: "어떤 전략으로 달릴래?",
     options: [
       {
         emoji: "🔥",
-        text: "한계 너머까지 밀어붙여 폴포지션을 노린다.",
+        text: "한계 너머까지 밀어붙여 가장 좋은 출발 자리를 노린다.",
         weights: [3, -1, 0, 2, 1, 0, 2, 2],
       },
       {
@@ -99,7 +99,7 @@ export const QUESTIONS: Question[] = [
   },
   {
     id: 4,
-    context: "챔피언십 포인트 차이가 크지 않은데, 팀에서 팀메이트에게 자리를 양보하라는 오더가 내려왔어.",
+    context: "순위 차이가 크지 않은 상황에서, 팀이 팀메이트에게 자리를 양보하라는 지시를 내렸어.",
     question: "넌?",
     options: [
       {
@@ -119,7 +119,7 @@ export const QUESTIONS: Question[] = [
       },
       {
         emoji: "😤",
-        text: "따르긴 하지만 팀 라디오에서 강하게 항의한다.",
+        text: "따르긴 하지만 무전으로 강하게 항의한다.",
         weights: [1, 0, 0, 3, 0, 0, 0, 3],
       },
     ],
@@ -131,7 +131,7 @@ export const QUESTIONS: Question[] = [
     options: [
       {
         emoji: "📊",
-        text: "랩타임과 데이터로 퍼포먼스를 설명한다.",
+        text: "기록과 수치로 퍼포먼스를 설명한다.",
         weights: [0, 3, 3, -1, 0, 1, 2, 0],
       },
       {
@@ -256,7 +256,7 @@ export const QUESTIONS: Question[] = [
       },
       {
         emoji: "💪",
-        text: "모든 역경 속에서도 포디엄을 찾아낼 때",
+        text: "모든 역경 속에서도 시상대에 오를 때",
         weights: [2, 1, 0, 2, 3, 1, 2, 0],
       },
     ],
@@ -400,12 +400,12 @@ export const QUESTIONS: Question[] = [
   },
   {
     id: 15,
-    context: "파이널 랩에서 팀이 무선으로 '박스! 지금 들어와라'고 외치고 있어.",
-    question: "지금 피트인하면 포지션을 잃을 것 같아. 어떻게 해?",
+    context: "마지막 바퀴, 팀이 무전으로 '지금 바로 들어와!'라고 외치고 있어.",
+    question: "지금 들어가면 현재 순위를 잃을 것 같아. 어떻게 해?",
     options: [
       {
         emoji: "📥",
-        text: "즉시 피트인한다. 팀 전략을 신뢰해.",
+        text: "즉시 들어간다. 팀 전략을 신뢰해.",
         weights: [-1, 2, 0, 0, 0, 3, 1, -3],
       },
       {
@@ -415,7 +415,7 @@ export const QUESTIONS: Question[] = [
       },
       {
         emoji: "💬",
-        text: "팀과 협상하며 30초 더 달린다.",
+        text: "팀과 협상하며 조금 더 달린다.",
         weights: [1, 1, 2, 0, 1, 1, 2, 1],
       },
       {

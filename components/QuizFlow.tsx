@@ -1,16 +1,25 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useMemo } from "react";
 import { useRouter } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import { QUESTIONS } from "@/data/questions";
-import type { DimensionWeights } from "@/data/questions";
+import type { DimensionWeights, QuestionOption } from "@/data/questions";
 import { calculateMatches, encodeResults } from "@/lib/scoring";
 
 const ZERO_VECTOR: DimensionWeights = [0, 0, 0, 0, 0, 0, 0, 0];
 
 function addWeights(a: DimensionWeights, b: DimensionWeights): DimensionWeights {
   return a.map((v, i) => v + b[i]) as DimensionWeights;
+}
+
+function shuffle<T>(arr: T[]): T[] {
+  const result = [...arr];
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [result[i], result[j]] = [result[j], result[i]];
+  }
+  return result;
 }
 
 export default function QuizFlow() {
@@ -21,16 +30,20 @@ export default function QuizFlow() {
   const [direction, setDirection] = useState(1);
 
   const question = QUESTIONS[currentIndex];
-  const progress = ((currentIndex) / QUESTIONS.length) * 100;
+  const progress = (currentIndex / QUESTIONS.length) * 100;
 
-  function handleSelect(optionIndex: number) {
+  // Re-shuffle only when the question changes. QUESTIONS is a static constant so
+  // `question` is a stable reference per index — no exhaustive-deps issue.
+  const shuffledOptions: QuestionOption[] = useMemo(
+    () => shuffle(question.options),
+    [question]
+  );
+
+  function handleSelect(shuffledIdx: number) {
     if (selected !== null) return;
-    setSelected(optionIndex);
+    setSelected(shuffledIdx);
 
-    const newVector = addWeights(
-      userVector,
-      question.options[optionIndex].weights
-    );
+    const newVector = addWeights(userVector, shuffledOptions[shuffledIdx].weights);
 
     setTimeout(() => {
       if (currentIndex < QUESTIONS.length - 1) {
@@ -46,8 +59,6 @@ export default function QuizFlow() {
       }
     }, 420);
   }
-
-  const optionLetters = ["A", "B", "C", "D"];
 
   return (
     <div className="min-h-screen bg-[#0A0A0A] flex flex-col">
@@ -98,13 +109,13 @@ export default function QuizFlow() {
 
             {/* 선택지 */}
             <div className="flex flex-col gap-3">
-              {question.options.map((option, idx) => {
+              {shuffledOptions.map((option, idx) => {
                 const isSelected = selected === idx;
                 const isDisabled = selected !== null && !isSelected;
 
                 return (
                   <motion.button
-                    key={idx}
+                    key={option.text}
                     onClick={() => handleSelect(idx)}
                     disabled={selected !== null}
                     whileHover={selected === null ? { x: 4 } : {}}
